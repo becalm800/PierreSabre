@@ -14,7 +14,7 @@ public class Traitre extends Samourai{
 	@Override
 	public void direBonjour() {
 		super.direBonjour();
-		parler("Mais je suis un traître et mon niveau de traîtrise est : " + niveauTraitrise + ". Chut!");
+		parler("Mais je suis un traître et mon niveau de traîtrise est : " + niveauTraitrise + ". Chut !");
 	}
 	
 	public void ranconner(Commercant commercant) {
@@ -28,7 +28,7 @@ public class Traitre extends Samourai{
 			commercant.parler("Tout de suite grand " + getNom() + ".");
 		}
 		else {
-			parler("Mince je ne peux plus rançonner personne sinon un samourai risque me démasquer !");
+			parler("Mince je ne peux plus rançonner personne sinon un samouraï risque de me démasquer !");
 		}
 	}
 	
