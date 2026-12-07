@@ -56,8 +56,7 @@ public class Humain {
 	
 	public void faireConnaissanceAvec(Humain humain) {
 		direBonjour();
-		repondre(humain);
-		humain.memoriser(this);
+		humain.repondre(this);
 		memoriser(humain);
 	}
 	
@@ -75,11 +74,12 @@ public class Humain {
 	}
 	
 	private void repondre(Humain humain) {
-		humain.direBonjour();	
+		direBonjour();	
+		memoriser(humain);
 	}
 	
 	public void listerConnaissance() {
-		String texte = "(" + getNom() + ") - Je connais beaucoup de monde dont: ";
+		String texte = "(" + getNom() + ") - Je connais beaucoup de monde dont : ";
 		for (int i = 0; i < nbConnaissance; i++) {
 			if (i < nbConnaissance - 1) {
 				texte += memoire[i].getNom();
